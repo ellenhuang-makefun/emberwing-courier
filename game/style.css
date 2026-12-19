@@ -1,0 +1,5 @@
+html,body{margin:0;height:100%;background:#0b1626;overflow:hidden}
+#stage{height:100%;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#1d3a5f,#08111f 70%)}
+#sky{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;box-shadow:0 18px 60px #000a}
+#hint{position:fixed;left:50%;bottom:8px;transform:translateX(-50%);color:#dbeafe;
+font:600 13px system-ui,sans-serif;text-shadow:0 1px 4px #000;white-space:nowrap;opacity:.9}
